@@ -2,7 +2,7 @@
 
 ## Portfolio Info
 
-- **Nama:** Budi Santoso
+- **Nama:** Achmad Junaedi
 - **Repository:** https://github.com/AchmadJun/achmadjunaedi-portofolio
 - **Date:** 04 Mei 2026
 
