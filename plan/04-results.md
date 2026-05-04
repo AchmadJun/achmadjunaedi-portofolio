@@ -4,6 +4,7 @@
 
 - **Nama:** Achmad Junaedi
 - **Repository:** https://github.com/AchmadJun/achmadjunaedi-portofolio
+- **Live URL:** https://achmadjun.github.io/achmadjunaedi-portofolio/
 - **Date:** 04 Mei 2026
 
 ---
